@@ -24,7 +24,3 @@ Run `python scripts/oracle_run.py --help`, then the fixed-tuning and CV scripts 
 CV retains all calibration lines and holds out approximately 10% of acquired lines outside the calibration region. It selects independently per slice; the nine-versus-seven volume split pertains to fixed tuning and the matched comparison.
 
 The saved unregularized baseline requires further numerical investigation, and the results are not a clinical validation. See the report for exclusions, selection-grid dependence, solver budgets, and further limitations.
-
-## Attribution
-
-The raw data originate from fastMRI; reconstruction uses BART. Cite the fastMRI dataset, BART, ESPIRiT, SENSE, FISTA, and sparse MRI publications as appropriate. AI assistance was used to support explanation, programming, analysis, and report preparation; the project author is responsible for reviewing and verifying the work.
