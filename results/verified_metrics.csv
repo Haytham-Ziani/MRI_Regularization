@@ -1,0 +1,18 @@
+volume,role,method,lambda_value,nmse,recorded_nmse,difference,reconstruction,iterations
+file1001221_slice_018,Minimum,Unregularized SENSE,0,3.5878117084503174,3.5878117084503174,0.0,/Users/haytham/Desktop/untitled folder/bart_espirit_oracle_32acs/results/file1001221_slice_018/recon_zero_020,1000
+file1001221_slice_018,Minimum,Oracle (best tested),0.007197901996334736,0.009115884080529213,0.009115884080529213,0.0,/Users/haytham/Desktop/untitled folder/bart_espirit_oracle_32acs/results/file1001221_slice_018/recon_final_037,1000
+file1001221_slice_018,Minimum,"Fixed, nine volumes",0.026777318003286792,0.009929308667778969,0.009929308667778969,0.0,/Users/haytham/Documents/ChatGPT/Regularization/visualization/reconstructions/file1001221_slice_018_fixed,1000
+file1001221_slice_018,Minimum,Per-volume CV,0.01290877810955775,0.009266606532037258,0.009266606532037258,0.0,/Users/haytham/Documents/ChatGPT/Regularization/cv_results/file1001221_slice_018/full_reconstruction,1000
+file1001148_slice_016,Median,Unregularized SENSE,0,10.722777366638184,10.722777366638184,0.0,/Users/haytham/Desktop/untitled folder/bart_espirit_oracle_32acs/results/file1001148_slice_016/recon_zero_020,1000
+file1001148_slice_016,Median,Oracle (best tested),0.03168398341617029,0.010953805409371853,0.010953805409371853,0.0,/Users/haytham/Desktop/untitled folder/bart_espirit_oracle_32acs/results/file1001148_slice_016/recon_final_036,1000
+file1001148_slice_016,Median,"Fixed, nine volumes",0.026777318003286792,0.010974776931107044,0.010974777862429619,-9.313225746154785e-10,/Users/haytham/Documents/ChatGPT/Regularization/visualization/reconstructions/file1001148_slice_016_fixed,1000
+file1001148_slice_016,Median,Per-volume CV,0.08,0.011997717432677746,0.011997717432677746,0.0,/Users/haytham/Documents/ChatGPT/Regularization/cv_results/file1001148_slice_016/full_reconstruction,1000
+file1002546_slice_021,Maximum,Unregularized SENSE,0,3.5465614795684814,3.5465614795684814,0.0,/Users/haytham/Desktop/untitled folder/bart_espirit_oracle_32acs/results/file1002546_slice_021/recon_zero_020,1000
+file1002546_slice_021,Maximum,Oracle (best tested),0.006415337646678596,0.01107337698340416,0.011073377914726734,-9.313225746154785e-10,/Users/haytham/Desktop/untitled folder/bart_espirit_oracle_32acs/results/file1002546_slice_021/recon_final_038,1000
+file1002546_slice_021,Maximum,"Fixed, nine volumes",0.026777318003286792,0.012899192981421947,0.012899193912744522,-9.313225746154785e-10,/Users/haytham/Documents/ChatGPT/Regularization/visualization/reconstructions/file1002546_slice_021_fixed,1000
+file1002546_slice_021,Maximum,Per-volume CV,0.026777318003286792,0.012899192981421947,0.012899193912744522,-9.313225746154785e-10,/Users/haytham/Documents/ChatGPT/Regularization/cv_results/file1002546_slice_021/full_reconstruction,1000
+file1001148_slice_016,lambda illustration,zero,0,10.722777366638184,,,,1000
+file1001148_slice_016,lambda illustration,small,0.0028067788696289064,0.027211211621761322,,,,1000
+file1001148_slice_016,lambda illustration,oracle,0.03168398341617029,0.010953805409371853,,,,1000
+file1001148_slice_016,lambda illustration,large,4.037410751465873,0.047631025314331055,,,,1000
+file1001148_slice_016,lambda illustration,recorded_upper,280.6778869628906,1.0,,,,1000

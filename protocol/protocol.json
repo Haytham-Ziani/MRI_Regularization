@@ -1,0 +1,31 @@
+{
+  "protocol": "One fixed, seeded 90:10 holdout of acquired phase-encoding lines; all 32 ACS lines stay in training.",
+  "seed": "SHA256(volume name + '|kspace_cv_20261124') first 8 bytes, little endian",
+  "grid": [
+    0.003,
+    0.00432078070591869,
+    0.0062230486362130615,
+    0.008962809493114333,
+    0.01290877810955775,
+    0.018591999797587536,
+    0.026777318003286792,
+    0.03856630632828355,
+    0.05554551742726575,
+    0.08
+  ],
+  "selection_iterations": 500,
+  "full_iterations": 1000,
+  "excluded": "file1000277_slice_021",
+  "held_out_test_volumes": [
+    "file1000842_slice_019",
+    "file1001077_slice_017",
+    "file1001096_slice_017",
+    "file1001148_slice_016",
+    "file1001221_slice_018",
+    "file1002280_slice_017",
+    "file1002546_slice_021"
+  ],
+  "grid_provenance": "Previously fixed based on the training-oracle study; no reference image used for per-volume selection.",
+  "selection": "minimum normalized squared complex prediction error over all coils and held-out lines; ties choose smaller lambda",
+  "forward_operator_relative_check": 2.1541400485602935e-07
+}
